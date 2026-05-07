@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>AI Detector PRO</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+
+<body>
+
+<div class="header">
+🤖 AI DETECTOR PRO
+<div class="owner">👤 Adham Ziyodullayev</div>
+</div>
+
+<div class="container">
+
+<textarea id="text" placeholder="Matn yozing yoki PDF yuklang..."></textarea>
+
+<div class="btns">
+<button onclick="analyze()">🔍 Analiz</button>
+<input type="file" onchange="loadFile(event)">
+<button onclick="clearAll()">🗑 Clear</button>
+</div>
+
+<div class="result">
+<p>AI: <span id="ai">0%</span></p>
+<div class="bar"><div id="aiBar" class="ai"></div></div>
+
+<p>Human: <span id="hu">0%</span></p>
+<div class="bar"><div id="huBar" class="human"></div></div>
+</div>
+
+<div id="output" class="box">Natija shu yerda chiqadi...</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
